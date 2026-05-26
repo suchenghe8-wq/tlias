@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/main/java/com/itheima/mapper/DeptMapper.java" value="172e1f29-65c8-484c-8993-1b312d7cc879" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/itheima/mapper/EmpLogMapper.java" value="172e1f29-65c8-484c-8993-1b312d7cc879" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/itheima/mapper/EmpMapper.java" value="172e1f29-65c8-484c-8993-1b312d7cc879" />
+  </component>
+</project>
